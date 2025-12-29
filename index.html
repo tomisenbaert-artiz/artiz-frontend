@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+   <html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <!--=============== REMIXICONS ===============-->
+      <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet">
+
+      <!--=============== CSS ===============-->
+      <link rel="stylesheet" href="assets/css/styles.css">
+
+      <title>Art'Iz Kunstacademie</title>
+   </head>
+   <body>
+      <!--=============== HEADER ===============-->
+      <header class="header">
+         <nav class="nav container">
+            <div class="nav__data">
+               <a href="#" class="nav__logo">
+                  <img class="logo" src="/assets/img/logo-center.jpg"> <!-- added class logo for responsive styling -->
+               </a>
+               
+               <div class="nav__toggle" id="nav-toggle">
+                  <i class="ri-menu-line nav__burger"></i>
+                  <i class="ri-close-line nav__close"></i>
+               </div>
+            </div>
+
+            <!--=============== NAV MENU ===============-->
+            <div class="nav__menu" id="nav-menu">
+               <ul class="nav__list">
+                  <li><a href="#home" class="nav__link"><i class="ri-home-line"> </i> Home</a></li>
+
+                  <li><a href="#kalender" class="nav__link"><i class="ri-calendar-event-line"></i>Kalender</a></li>
+
+                  <!--=============== DROPDOWN 1 ===============-->
+                  <li class="dropdown__item">
+                     <div class="nav__link">
+                        <i class="ri-file-list-line"></i>Aanbod <i class="ri-arrow-down-s-line dropdown__arrow"></i>
+                     </div>
+
+                     <ul class="dropdown__menu">
+                        <li>
+                           <a href="#beeld" class="dropdown__link">
+                              <i class="ri-brush-line"></i> Beeld
+                           </a>                          
+                        </li>
+
+                        <li>
+                           <a href="#muziek" class="dropdown__link">
+                              <i class="ri-music-fill"></i> Muziek
+                           </a>
+                        </li>
+
+                        <li>
+                           <a href="#woord" class="dropdown__link">
+                              <i class="ri-speak-line"></i> Woord
+                           </a>
+                        </li>
+
+
+
+                        <!--=============== DROPDOWN SUBMENU ===============
+                        <li class="dropdown__subitem">
+                           <div class="dropdown__link">
+                              <i class="ri-bar-chart-line"></i> Reports <i class="ri-add-line dropdown__add"></i>
+                           </div>
+
+                           <ul class="dropdown__submenu">
+                              <li>
+                                 <a href="#" class="dropdown__sublink">
+                                    <i class="ri-file-list-line"></i> Documents
+                                 </a>
+                              </li>
+      
+                              <li>
+                                 <a href="#" class="dropdown__sublink">
+                                    <i class="ri-cash-line"></i> Payments
+                                 </a>
+                              </li>
+      
+                              <li>
+                                 <a href="#" class="dropdown__sublink">
+                                    <i class="ri-refund-2-line"></i> Refunds
+                                 </a>
+                              </li>
+                           </ul>
+                        </li>-->
+                     </ul>
+                  </li>
+                  
+                  <li><a href="#inschrijven" class="nav__link"><i class="ri-ball-pen-line"></i>Inschrijven</a></li>
+
+                  <li><a href="#socialmedia" class="nav__link"><i class="ri-information-line"></i>Sociale Media</a></li>
+
+                  <!--=============== DROPDOWN 2 ===============
+                  <li class="dropdown__item">
+                     <div class="nav__link">
+                        Users <i class="ri-arrow-down-s-line dropdown__arrow"></i>
+                     </div>
+
+                     <ul class="dropdown__menu">
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i class="ri-user-line"></i> Profiles
+                           </a>                          
+                        </li>
+
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i class="ri-lock-line"></i> Accounts
+                           </a>
+                        </li>
+
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i class="ri-message-3-line"></i> Messages
+                           </a>
+                        </li>
+                     </ul>
+                  </li>-->
+
+                  <li><a href="#contact" class="nav__link"><i class="ri-contacts-book-2-line"></i>Contact</a></li>
+               </ul>
+            </div>
+         </nav>
+      </header>
+
+      <!--=============== THREE COLUMNS =============== -->
+      <section class="rows">
+      <div class="row">
+
+        <div class="column">
+            <h3>ontdek jouw talent!</h3>
+            <p>Vonkje, passie of puur talent? Kunst kan je leren en verder ontwikkelen.</p><p>Bekijk ons aanbod en  investeer in jezelf!</p>
+            <a href="#" class="button">AANBOD</a>
+        </div>
+
+        <div class="column">
+            <h3>Art'Iz leerling worden</h3>
+            <p>Wil je een leerling worden? Of wil je je opnieuw inschrijven voor een spetterend creatief jaar?</p><p>Ontdek onze tarieven en schrijf je in.</p>
+            <a href="#" class="button">INSCHRIJVEN</a>
+        </div>
+
+        <div class="column">
+            <h3>ons jaarplan</h3>
+            <p>Er valt heel wat te doen bij Art'Iz! We zijn een actieve school en zetten vollop in op interne en externe samenwerkingen, workshops, uitstappen en vooral toonmomenten. Ontdek met ons mee. En zet ze met stip in je agenda!</p>
+            <a href="#" class="button">KALENDER</a>
+        </div>
+      </div>
+      </section>
+
+      <!--=============== ARTICLES =============== -->
+      <section class="articles" id="articles">
+         <div class="articles__container">
+            <h2 class="articles__title">Art'Iz in de pers</h2>
+            <div class="articles__grid">
+               <article class="article__card">
+                  <a href=""><img src="/assets/img/artikel1.png" alt="Artikel 1" class="article__image"></a>
+               </article>
+               <article class="article__card">
+                  <img src="/assets/img/artikel2.png" alt="Artikel 2" class="article__image">
+               </article>
+               <article class="article__card">
+                  <img src="/assets/img/artikel3.png" alt="Artikel 3" class="article__image">
+               </article>
+               <article class="article__card">
+                  <img src="/assets/img/artikel4.png" alt="Artikel 4" class="article__image">
+               </article>
+               <article class="article__card">
+                  <img src="/assets/img/artikel5.png" alt="Artikel 5" class="article__image">
+               </article>
+            </div>
+         </div>
+      </section>
+      
+
+
+
+      <!--=============== FOOTER =============== -->
+      <footer class="footer">
+         <div class="footer__container">
+            <!-- FOOTER LEFT: LOGO -->
+            <div class="footer__left">
+               <img src="/assets/img/logo.jpg" class="footer__logo" alt="Art'Iz Logo">
+            </div>
+
+            <!-- FOOTER CENTER: ADRES & CONTACT -->
+            <div class="footer__content">
+               <div class="footer__section">
+                  <h3 class="footer__title">Adres</h3>
+                  <p class="footer__text">
+                     Art'Iz Kunstacademie<br>
+                     Kruisstraat 13<br>
+                     8870 Izegem
+                  </p>
+               </div>
+
+               <div class="footer__section">
+                  <h3 class="footer__title">Contact</h3>
+                  <p class="footer__text">
+                     <i class="ri-phone-fill"></i> <a href="tel:+3251303435">+32 51 30 34 35</a><br>
+                     <i class="ri-mail-line"></i> <a href="mailto:administratie@artiz-izegem.be">administratie@artiz-izegem.be</a><br>
+                     <i class="ri-global-line"></i> <a href="#">www.artiz-izegem.be</a>
+                  </p>
+               </div>
+            </div>
+         </div>
+      </footer>
+
+         <!-- FOOTER BOTTOM: COPYRIGHT! -->
+      <footer class="footer">
+         <div class="footer__bottom">
+            <p class="footer__copyright">&#169; 2024 Art'Iz Kunstacademie. All rights reserved.</p>
+         </div>
+      </footer>
+
+      
+
+
+
+      <!--=============== MAIN JS ===============-->
+      <script src="assets/js/main.js"></script>
+   </body>
+</html>

@@ -1,0 +1,14 @@
+# Windows OS junk files
+Thumbs.db
+Thumbs.db:encryptable
+ehtumbs.db
+Desktop.ini
+
+# Temporary files and folders
+$RECYCLE.BIN/
+*.tmp
+*.bak
+*.swp
+*~
+
+
